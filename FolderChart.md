@@ -28,6 +28,6 @@ Distributed as the NuGet package [FarNet.FolderChart](https://www.nuget.org/pack
 
 Pictures of two modes (pie and bars):
 
-![](http://farnet.googlecode.com/files/demo1-pie.PNG)
+![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/FolderChart-pie.png)
 
-![](http://farnet.googlecode.com/files/demo2-bar.PNG)
+![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/FolderChart-bar.png)

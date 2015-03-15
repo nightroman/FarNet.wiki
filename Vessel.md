@@ -46,6 +46,6 @@ Image of smart history training results from one machine (produced in R, not by
 the module). Numbers are differences between the plain and smart history lists
 depending on two factors.
 
-![](http://farnet.googlecode.com/files/_101230_232610_Vessel.GIF)
+![](http://https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/Vessel.gif)
 
 ---
