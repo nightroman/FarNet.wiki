@@ -81,16 +81,16 @@ The same in F#
 
 The source code is included to the FarNet package.
 
-[Backslash](http://code.google.com/p/farnet/source/browse/trunk/Modules/Backslash)
+[Backslash](https://github.com/nightroman/FarNet/tree/master/Modules/Backslash)
 
 * Escapes and unescapes \ and " in editor selection with \
 
-[EditorKit](http://code.google.com/p/farnet/source/browse/trunk/Modules/EditorKit)
+[EditorKit](https://github.com/nightroman/FarNet/tree/master/Modules/EditorKit)
 
 * Trims line ends on saving a file
 * Sets tabs expansion mode to *All* for some files
 
-[FarNet.Demo](http://code.google.com/p/farnet/source/browse/trunk/Modules/FarNet.Demo)
+[FarNet.Demo](https://github.com/nightroman/FarNet/tree/master/Modules/FarNet.Demo)
 
 * Host class (not pre-loaded)
 * Menu tool class (all areas)
