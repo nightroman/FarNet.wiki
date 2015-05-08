@@ -38,3 +38,18 @@ Some examples on different machines:
 - *FarNetInclude2* is set to *C:\Program Files\Microsoft Visual Studio 10.0\VC\include*
 
 In other words, some version of this file is needed for compiling successfully.
+
+The built plug-in, FarNet assemblies, and other files are automatically copied
+to *C:\Bin\Far\Win32* or *C:\Bin\Far\x64* depending on the current platform.
+These locations currently cannot be configured.
+
+If you build by Visual Studio then the *TargetFrameworkVersion* is *v4.5*.
+Other versions, e.g. *v4.0* and *v3.5* are built by *Invoke-Build* as:
+
+    ib Build -TargetFrameworkVersion v4.0
+
+Note that for such builds you may need Visual Studio 2010 and even Visual
+Studio 2008 installed because *FarNetMan* is the C++/CLR project and Visual
+Studio 2013 uses earlier versions in order to build it.
+
+---
