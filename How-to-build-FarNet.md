@@ -44,12 +44,12 @@ to *C:\Bin\Far\Win32* or *C:\Bin\Far\x64* depending on the current platform.
 These locations currently cannot be configured.
 
 If you build by Visual Studio then the *TargetFrameworkVersion* is *v4.5*.
-Other versions, e.g. *v4.0* and *v3.5* are built by *Invoke-Build* as:
+Other versions, e.g. *v4.0* and *v3.5*, are built by *Invoke-Build* as:
 
-    ib Build -TargetFrameworkVersion v4.0
+    ib Build -TargetFrameworkVersion v3.5
 
-Note that for such builds you may need Visual Studio 2010 and even Visual
-Studio 2008 installed because *FarNetMan* is the C++/CLR project and Visual
-Studio 2013 uses earlier versions in order to build it.
+Note that for such builds you may have to have Visual Studio 2010 and even
+Visual Studio 2008 installed because *FarNetMan* is a C++/CLR project and
+Visual Studio 2013 uses earlier versions in order to build it.
 
 ---
