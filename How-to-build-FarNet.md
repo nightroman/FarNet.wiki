@@ -1,7 +1,7 @@
 
 Prerequisites
 
-- Microsoft Visual Studio Community 2013.
+- Microsoft Visual Studio Community 2013 or 2015.
 - Far Manager in *C:\Bin\Far\Win32* or *C:\Bin\Far\x64*.
 - [Invoke-Build](https://github.com/nightroman/Invoke-Build) tools in the path, at least *Invoke-Build.ps1* and *ib.cmd*.
 - PowerShell execution policy is *RemoteSigned*, *Unrestricted*, or *Bypass*.
@@ -16,9 +16,10 @@ Or, if `<path>` is the current directory:
 
     ib Meta
 
-Open *FarNetAccord.sln* in Visual Studio and set the project *FarNetMan* as the
-startup project. Choose the configuration *Debug* or *Release* and the platform
-*Win32* or *x64*. Do not use the platform *Mixed* which is set by default.
+Open *FarNetAccord.sln* in Visual Studio. If it is Visual Studio 2015 allow it
+to convert projects. After opening set *FarNetMan* as the startup project.
+Choose the configuration *Debug* or *Release* and the platform *Win32* or
+*x64*. Do not use the platform *Mixed* which is set by default.
 
 Now you can try to build the solution. There may be a known issue. On some
 machines you can get an error
