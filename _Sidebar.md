@@ -1,6 +1,4 @@
 
-* [[Far Manager]]
-
 FarNet and modules
 
 * [[FarNet]]
@@ -14,4 +12,5 @@ FarNet and modules
 
 Appendix
 
+* [[Far Manager]]
 * [[How to build FarNet]]
