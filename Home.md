@@ -33,8 +33,8 @@ The project FarNet is the framework itself and the family of modules and tools
 
 *HelpDown* - tools for composing Far Manager help in markdown
 
+* [HtmlToFarHelp](https://github.com/nightroman/FarNet/tree/master/HelpDown/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
 * [MarkdownToHtml](https://www.nuget.org/packages/MarkdownToHtml) - Converts markdown files to HTML files
-* [HtmlToFarHelp](https://www.nuget.org/packages/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
 
 For building FarNet on your own
 
