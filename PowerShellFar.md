@@ -16,5 +16,6 @@ Distributed as the NuGet package [FarNet.PowerShellFar](https://www.nuget.org/pa
 
 - [[PowerShellFar features]] - overview of the main menu features
 - [[Out-FarPanel walkthrough|Out~FarPanel walkthrough]] - how to explore any .NET objects
+- [[TabExpansion2]] - how to define code completers
 
 ---
