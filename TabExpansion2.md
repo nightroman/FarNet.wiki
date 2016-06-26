@@ -3,7 +3,10 @@ PowerShell v3+ provides powerful code completion tools and ability to customize
 and extend them even though official guidelines are seemingly missing. One way
 is to replace the native function `TabExpansion2` with a slightly modified.
 
-### [TabExpansion2.ps1](https://github.com/nightroman/FarNet/blob/master/PowerShellFar/TabExpansion2.ps1)
+### TabExpansion2.ps1
+
+- [TabExpansion2.ps1 source](https://github.com/nightroman/FarNet/blob/master/PowerShellFar/TabExpansion2.ps1)
+- [TabExpansion2 @ PSGallery](https://www.powershellgallery.com/packages/TabExpansion2)
 
 `TabExpansion2.ps1` defines the custom function `TabExpansion2` and functions
 registering three kind of completers. `TabExpansion2.ps1` (with the extension)
