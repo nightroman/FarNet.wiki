@@ -46,7 +46,6 @@ The steps to perform in order to create a module and see how it works:
 "Hello" in C#, shown as the item "Hello" in Far Manager plugin menus (`[F11]`)
 
 ```c#
-
     using System;
     using FarNet;
 
@@ -64,20 +63,19 @@ The steps to perform in order to create a module and see how it works:
 The same in F#
 
 ```FSharp
-
     module Test
     open FarNet
 
     [<System.Runtime.InteropServices.Guid("c70150d8-42ea-402a-be06-6ff85555fa33")>]
-    [<ModuleTool(Name = "Hello", Options = ModuleToolOptions.AllAreas)>]
-    type public FSharpTool() =
+    [<ModuleTool(Name = "Hello", Options = ModuleToolOptions.AllMenus)>]
+    type FSharpTool() =
         inherit ModuleTool()
         override this.Invoke(sender, e) =
             Far.Api.Message("Hello!")
 ```
 
 ---
-### More samples, tutorial but doing useful things
+### More samples
 
 The source code is included to the FarNet package.
 
@@ -99,5 +97,15 @@ The source code is included to the FarNet package.
 * Settings classes (various settings)
 * Module help files (.hlf, English and Russian)
 * Localized module resources (English and Russian)
+
+[TryPanelCSharp](https://github.com/nightroman/FarNet/tree/master/Modules/TryPanelCSharp)
+
+* Explorer creating and deleting virtual files
+* Related panel with some user interaction
+* Plugin menu item which opens the panel
+
+[TryPanelFSharp](https://github.com/nightroman/FarNet/tree/master/Modules/TryPanelFSharp)
+
+* The same module as above but written in F#.
 
 ---
