@@ -30,6 +30,7 @@ The project FarNet is the framework itself and the family of modules and tools
 * [[CopyColor]] - Copy text with syntax highlighting to clipboard
 * [[Vessel]] - View/Edit/Save/SELect - file history tools
 * [[Drawer]] - Editor color drawers
+* [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md) - F# interactive, scripting, and editor services.
 
 *HelpDown* - tools for composing Far Manager help in markdown
 
