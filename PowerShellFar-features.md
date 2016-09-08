@@ -9,62 +9,10 @@ described below with pictures.
 ![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/psf-menu.png)
 
 ---
-### Command console
-
-Well, this is the PowerShell console. This is the genuine console where console
-applications work fine even with interaction, unlike in GUI PowerShell hosts.
-But this is not the *ConsoleHost*, this is the *FarHost* console with many
-advantages.
-
-First of all, the command line is an editor with usual actions, i.e. text
-selection, copy, cut, and paste work as expected, not like in the Windows
-console. And there are more features, see further.
-
----
-
-On typing the current command can be auto-completed from a pop-up menu with
-matching entries from the history. Note that history is persistent between
-sessions.
-
-![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/psf-cc-auto.png)
-
----
-
-`[Tab]` is for *TabExpansion*, as usual. But code completion is implemented as
-a pop-up menu with an incremental filter on typing. This is much more useful
-than *ConsoleHost* completion.
-
-![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/psf-cc-tab.png)
-
----
-
-`[F7]` shows the full command history list. The history is persistent between
-sessions, by default it keeps the last 1000 entries. Typing in the list works
-as an incremental filter.
-
-![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/psf-cc-history.png)
-
----
-
-`[F1]` in the command line shows in the viewer context dependent help for the
-current command or its parameter.
-
-![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/psf-cc-help.png)
-
----
-
-`[F4]` opens the editor where a multiline command can be composed or a code
-snippet pasted. The saved command is invoked on exiting. Note that syntax
-highlighting works in editors.
-
-![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/psf-cc-F4.png)
-
----
 ### Invoke commands
 
-Unlike *Command console* with its command line opened from panels, this command
-input box can be opened from almost any UI context. Note that `[Tab]` also
-works for *TabExpansion*.
+This command input box can be opened from almost any UI context.
+Use `[Tab]` for code completion.
 
 ![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/psf-ic-tab.png)
 
@@ -86,9 +34,9 @@ line. Output is appended to the same editor.
 
 Points of interest:
 
-- Syntax highlighting of commands and even command output.
-- Local and remote consoles are asynchronous and do not block the UI.
-- Unlike *Command console*, *Editor console* can be opened from any UI.
+- PowerShell syntax highlighting.
+- *Editor console* can be opened from any UI context.
+- Local and remote console commands do not block the UI.
 
 ![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/psf-editor-console.png)
 
