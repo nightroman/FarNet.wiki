@@ -1,6 +1,7 @@
+
 # ![FarNet](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/FarNetLogo.png) FarNet Wiki
 
-FarNet is the Far Manager platform for .NET modules and Windows PowerShell.
+FarNet is the Far Manager platform for .NET modules, Windows PowerShell, and F#.
 
 Far Manager is a file manager for Microsoft Windows. In addition to file system
 tools it provides the console command line, file viewer, and text editor with
@@ -13,24 +14,28 @@ languages.
 FarNet is such a wrapper. It exposes the .NET API in object oriented way and
 provides the runtime infrastructure for its modules.
 
-One of the modules is PowerShellFar. It implements the Windows PowerShell host
-and turns Far Manager into the console based integrated scripting environment.
+PowerShellFar implements the Windows PowerShell host and turns Far Manager into
+the console based integrated scripting environment. FSharpFar provides F#
+interactive and editor services. Other modules are various tools.
 
 ----
 
 * [[Far Manager]]
 
-The project FarNet is the framework itself and the family of modules and tools
+Development framework and modules
 
-* [[FarNet]] - .NET API for Far Manager and the runtime infrastructure for modules
-* [[PowerShellFar]] - Windows PowerShell host, scripts, modules, and more
+* [[FarNet]] - .NET API for Far Manager and the platform for modules
+* [[PowerShellFar]] - Windows PowerShell host, scripts, modules
+* [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md) - F# interactive, scripting, and editor services
+
+Various tool modules
+
 * [[RightWords]] - Spell-checker and thesaurus in editors and editor controls
 * [[FolderChart]] - Folder item sizes in a chart with some interaction
 * [[RightControl]] - Makes editor actions to work like in other editors
 * [[CopyColor]] - Copy text with syntax highlighting to clipboard
 * [[Vessel]] - View/Edit/Save/SELect - file history tools
 * [[Drawer]] - Editor color drawers
-* [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md) - F# interactive, scripting, and editor services.
 
 *HelpDown* - tools for composing Far Manager help in markdown
 
