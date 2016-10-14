@@ -20,7 +20,7 @@ interactive and editor services. Other modules are various tools.
 
 ----
 
-* [[Far Manager]]
+* [Far Manager](https://en.wikipedia.org/wiki/Far_Manager)
 
 Development framework and modules
 

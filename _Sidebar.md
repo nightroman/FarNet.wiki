@@ -1,6 +1,5 @@
 
-FarNet and modules
-
+* [[Home]]
 * [[FarNet]]
 * [[PowerShellFar]]
 * [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md)
@@ -10,8 +9,3 @@ FarNet and modules
 * [[CopyColor]]
 * [[Vessel]]
 * [[Drawer]]
-
-Appendix
-
-* [[Far Manager]]
-* [[How to build FarNet]]

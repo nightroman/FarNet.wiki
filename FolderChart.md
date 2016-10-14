@@ -12,7 +12,6 @@ Requires .NET Framework 4.0 (charting and parallel processing).
 Distributed as the NuGet package [FarNet.FolderChart](https://www.nuget.org/packages/FarNet.FolderChart)
 
 - [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
-- [Как загрузить и установить](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.ru.txt)
 
 ----
 

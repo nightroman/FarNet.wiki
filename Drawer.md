@@ -11,7 +11,6 @@ It provides the following editor color tools, drawers:
 Distributed as the NuGet package [FarNet.Drawer](https://www.nuget.org/packages/FarNet.Drawer)
 
 - [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
-- [Как загрузить и установить](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.ru.txt)
 
 ---
 

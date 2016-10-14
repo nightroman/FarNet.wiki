@@ -11,8 +11,6 @@ OpenOffice and several popular web browsers. Dictionaries can be found at
 Distributed as the NuGet package [FarNet.RightWords](https://www.nuget.org/packages/FarNet.RightWords)
 
 - [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
-- [Как загрузить и установить](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.ru.txt)
-- [Russian forum](http://forum.farmanager.com/viewtopic.php?f=5&t=6493)
 
 ---
 ### Features

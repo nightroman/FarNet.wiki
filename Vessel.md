@@ -9,7 +9,6 @@ and provides related tools.
 Distributed as the NuGet package [FarNet.Vessel](https://www.nuget.org/packages/FarNet.Vessel)
 
 - [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
-- [Как загрузить и установить](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.ru.txt)
 
 ---
 ### Features

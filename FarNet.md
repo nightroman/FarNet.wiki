@@ -10,9 +10,6 @@ FarNet, as the platform for .NET modules, is installed in the first place.
 Distributed as the NuGet package [FarNet](https://www.nuget.org/packages/FarNet)
 
 - [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
-- [Как загрузить и установить](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.ru.txt)
-- [English forum](http://forum.farmanager.com/viewtopic.php?f=39&t=3884)
-- [Russian forum](http://forum.farmanager.com/viewtopic.php?f=5&t=419)
 
 ---
 ### FarNet API
