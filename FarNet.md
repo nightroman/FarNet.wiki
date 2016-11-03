@@ -101,8 +101,9 @@ The source code is included to the FarNet package.
 * Related panel with some user interaction
 * Plugin menu item which opens the panel
 
-[TryPanelFSharp](https://github.com/nightroman/FarNet/tree/master/Modules/TryPanelFSharp)
+[TryPanelFSharp](https://github.com/nightroman/FarNet/tree/master/FSharpFar/samples/TryPanelFSharp)
 
 * The same module as above but written in F#.
+* With FSharpFar this code can be used as a script.
 
 ---
