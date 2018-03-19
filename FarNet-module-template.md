@@ -1,4 +1,6 @@
 
+[.NET SDK]: https://www.microsoft.com/net/learn/get-started/windows
+
 With [.NET SDK] installed with Visual Studio 2017 or manually, the easiest way
 to create module projects is using *FarNet.template* from the NuGet gallery.
 
