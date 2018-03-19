@@ -29,8 +29,8 @@ FarNet API documentation is included to the package as *FarNetApi.chm*.
 [.NET SDK]: https://www.microsoft.com/net/learn/get-started/windows
 
 With [.NET SDK] installed with Visual Studio 2017 or manually, the easiest way
-to create module projects is using FarNet.template from the NuGet gallery. See
-[FarNet module template] for the instructions.
+to create module projects is using *FarNet.template* from the NuGet gallery.
+See [[FarNet module template]] for the instructions.
 
 Note that projects created from the template can be used for development and
 debugging in VSCode as well as in Visual Studio.
