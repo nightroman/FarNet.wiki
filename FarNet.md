@@ -19,11 +19,26 @@ are standard .NET assemblies (.dll) with references to:
 
 - *Far Manager\FarNet\FarNet.dll* - required, FarNet API
 - *Far Manager\FarNet\FarNet.Tools.dll* - optional, helper tools
+- *Far Manager\FarNet\FarNet.Settings.dll* - optional, module settings
 
 FarNet API documentation is included to the package as *FarNetApi.chm*.
 
 ---
-### Create a module
+### Create a module from FarNet.template
+
+[.NET SDK]: https://www.microsoft.com/net/learn/get-started/windows
+
+With [.NET SDK] installed with Visual Studio 2017 or manually, the easiest way
+to create module projects is using FarNet.template from the NuGet gallery. See
+[FarNet module template] for the instructions.
+
+Note that projects created from the template can be used for development and
+debugging in VSCode as well as in Visual Studio.
+
+With the template you avoid several manual steps described next.
+
+---
+### Create a module manually
 
 The steps to perform in order to create a module and see how it works:
 
@@ -34,41 +49,41 @@ The steps to perform in order to create a module and see how it works:
 - Create the module folder *"Far Manager\FarNet\Modules\Hello"*.
 - Copy *"Hello.dll"* to the module folder.
 - Start (restart) Far Manager.
-- Open the plugin menu (`[F11]`), see the item *"Hello"*.
-- Select the item, a dialog box with *"Hello!"* is shown.
+- Open the plugin menu (<kbd>F11</kbd>), see the item *"Hello..."*.
+- Select the item, it shows a dialog box with *"Hello..."*.
 
 ---
 ### Sample code
 
-"Hello" in C#, shown as the item "Hello" in Far Manager plugin menus (`[F11]`)
+"Hello" in C#, shown as the item "Hello" in Far Manager plugin menus (<kbd>F11</kbd>)
 
-```c#
-    using System;
-    using FarNet;
+```CSharp
+using System;
+using FarNet;
 
-    [System.Runtime.InteropServices.Guid("8f7ba3b1-7fe9-4912-9f30-b2f43ef47310")]
-    [ModuleTool(Name = "Hello", Options = ModuleToolOptions.AllMenus)]
-    public class Hello : ModuleTool
+[System.Runtime.InteropServices.Guid("f584e496-b801-4df3-be4f-2848d3a6e77c")]
+[ModuleTool(Name = "Hello.C#", Options = ModuleToolOptions.AllMenus)]
+public class Hello : ModuleTool
+{
+    public override void Invoke(object sender, ModuleToolEventArgs e)
     {
-        public override void Invoke(object sender, ModuleToolEventArgs e)
-        {
-            Far.Api.Message("Hello!");
-        }
+        Far.Api.Message("Hello from C# module!");
     }
+}
 ```
 
 The same in F#
 
 ```FSharp
-    module Test
-    open FarNet
+module Test
+open FarNet
 
-    [<System.Runtime.InteropServices.Guid("c70150d8-42ea-402a-be06-6ff85555fa33")>]
-    [<ModuleTool(Name = "Hello", Options = ModuleToolOptions.AllMenus)>]
-    type FSharpTool() =
-        inherit ModuleTool()
-        override this.Invoke(sender, e) =
-            Far.Api.Message("Hello!")
+[<System.Runtime.InteropServices.Guid("cc0ecb2f-552a-4fe4-90f0-227077386890")>]
+[<ModuleTool(Name = "Hello.F#", Options = ModuleToolOptions.AllMenus)>]
+type FSharpTool () =
+    inherit ModuleTool ()
+    override __.Invoke (_, e) =
+        Far.Api.Message "Hello from F# module!"
 ```
 
 ---
