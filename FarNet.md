@@ -89,8 +89,6 @@ type FSharpTool () =
 ---
 ### More samples
 
-The source code is included to the FarNet package.
-
 [Backslash](https://github.com/nightroman/FarNet/tree/master/Modules/Backslash)
 
 * Escapes and unescapes \ and " in editor selection with \
