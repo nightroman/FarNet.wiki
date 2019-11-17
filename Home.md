@@ -39,7 +39,7 @@ Various tool modules
 
 PowerShell modules
 
-* [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md)
+* [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md) - MongoDB explorer panel and tools
 
 *HelpDown* - tools for composing Far Manager help in markdown
 
