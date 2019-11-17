@@ -37,6 +37,10 @@ Various tool modules
 * [[Vessel]] - View/Edit/Save/SELect - file history tools
 * [[Drawer]] - Editor color drawers
 
+PowerShell modules
+
+* [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md)
+
 *HelpDown* - tools for composing Far Manager help in markdown
 
 * [HtmlToFarHelp](https://github.com/nightroman/FarNet/tree/master/HelpDown/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
