@@ -1,5 +1,5 @@
 
-[.NET SDK]: https://www.microsoft.com/net/learn/get-started/windows
+[.NET SDK]: https://dotnet.microsoft.com/learn/dotnet/hello-world-tutorial/intro
 
 With [.NET SDK] installed with Visual Studio 2017+ or manually, the easiest way
 to create module projects for [[FarNet]] is using *FarNet.template* from the
