@@ -1,7 +1,7 @@
 
 Prerequisites
 
-- Microsoft Visual Studio 2017 with C++ tools installed.
+- Microsoft Visual Studio 2017+ with C++ tools installed.
 - Far Manager in *C:\Bin\Far\x64* or *C:\Bin\Far\Win32*.
 - [Invoke-Build](https://github.com/nightroman/Invoke-Build) for build automation.
 
@@ -42,5 +42,5 @@ Other versions, e.g. *v4.0* and *v3.5*, are built by *Invoke-Build* as:
     Invoke-Build Build -TargetFrameworkVersion v3.5
 
 For such builds you must have Visual Studio 2010 or 2008 because *FarNetMan* is
-a C++/CLR project and it requires older tools in order to build it for .NET
+a C++/CLI project and it requires older tools in order to build it for .NET
 v4.0 or v3.5.

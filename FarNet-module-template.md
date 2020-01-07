@@ -1,12 +1,14 @@
 
 [.NET SDK]: https://www.microsoft.com/net/learn/get-started/windows
 
-With [.NET SDK] installed with Visual Studio 2017 or manually, the easiest way
+With [.NET SDK] installed with Visual Studio 2017+ or manually, the easiest way
 to create module projects for [[FarNet]] is using *FarNet.template* from the
 NuGet gallery.
 
 Projects created from the template can be used for development and debugging in
 Visual Studio and VSCode.
+
+*.NET Core is not supported at the moment*, see [#16](https://github.com/nightroman/FarNet/issues/16).
 
 To install the FarNet module template from the NuGet gallery, run:
 

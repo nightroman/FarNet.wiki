@@ -1,11 +1,13 @@
 ﻿
-[.NET SDK]: https://www.microsoft.com/net/learn/get-started/windows
+[.NET SDK]: https://dotnet.microsoft.com/learn/dotnet/hello-world-tutorial/intro
 
 FarNet provides the .NET API for Far Manager and the runtime infrastructure for
 its modules. The API is exposed in comfortable object oriented way and most of
 tedious programming is done internally.
 
 FarNet, as the platform for .NET modules, is installed in the first place.
+
+*.NET Core is not supported at the moment*, see [#16](https://github.com/nightroman/FarNet/issues/16).
 
 ---
 
@@ -28,7 +30,7 @@ FarNet API documentation is included to the package as *FarNetApi.chm*.
 ---
 ### Create a module from FarNet.template
 
-With [.NET SDK] installed with Visual Studio 2017 or manually, the easiest way
+With [.NET SDK] installed with Visual Studio 2017+ or manually, the easiest way
 to create module projects is using *FarNet.template* from the NuGet gallery.
 See [[FarNet module template]] for the instructions.
 
