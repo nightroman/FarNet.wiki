@@ -28,23 +28,24 @@ Development framework and modules
 * [[PowerShellFar]] - Windows PowerShell host, scripts, modules
 * [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md) - F# interactive, scripting, and editor services
 
-Various tool modules
+Utility modules
 
 * [[RightWords]] - Spell-checker and thesaurus in editors and editor controls
 * [[FolderChart]] - Folder item sizes in a chart with some interaction
 * [[RightControl]] - Makes editor actions to work like in other editors
 * [[CopyColor]] - Copy text with syntax highlighting to clipboard
-* [[Vessel]] - View/Edit/Save/SELect - file history tools
+* [[Vessel]] - Smart history of files and folders
 * [[Drawer]] - Editor color drawers
 
 PowerShell modules
 
-* [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md) - MongoDB explorer panel and tools
+* [FarGit](https://gist.github.com/nightroman/1d4806e4bcd2fae1b852) - Interactive Git commands
+* [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md) - MongoDB browser
 
 *HelpDown* - tools for composing Far Manager help in markdown
 
 * [HtmlToFarHelp](https://github.com/nightroman/FarNet/tree/master/HelpDown/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
-* [MarkdownToHtml](https://www.nuget.org/packages/MarkdownToHtml) - Converts markdown files to HTML files
+* [MarkdownToHtml](https://www.nuget.org/packages/MarkdownToHtml) - *Obsolete, use Pandoc instead*
 
 For building FarNet on your own
 
