@@ -40,6 +40,7 @@ Utility modules
 PowerShell modules
 
 * [FarGit](https://gist.github.com/nightroman/1d4806e4bcd2fae1b852) - Interactive Git commands
+* [FarLite](https://github.com/nightroman/FarLite/blob/master/README.md) - LiteDB browser
 * [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md) - MongoDB browser
 
 *HelpDown* - tools for composing Far Manager help in markdown
