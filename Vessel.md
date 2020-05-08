@@ -28,7 +28,7 @@ Our current model is non-parametric based on combination of simple methods and
 usage patterns extracted from the history. We assume that "interesting" items
 tend to be used periodically. We infer and use these periods dynamically.
 
-Items are ranked and sorted as described below.
+Items are grouped, ranked, and sorted as described below.
 
 **Rank 0**
 
@@ -37,12 +37,12 @@ This is the "move to front method".
 
 **Rank 1**
 
-Older items are sorted by evidences of using them the past for approximately
-same idle times as items have now. The whole time line is split in several
-spans on logarithmic scale (4, 8, 16, 32... hours).
+Older items are sorted by evidences of uses in the past for approximately same
+idle times as items have now. The time line is divided by spans on logarithmic
+scale (4, 8, 16, 32... hours).
 
 For the given item idle time we get its span `log2(idle hours)` and count
-recorded item uses for this span. This count is the rank used for sorting.
+recorded evidences for this span. This count is the rank used for sorting.
 
 **Rank 3**
 
@@ -58,11 +58,7 @@ experiments.
 **Rank 4**
 
 The remaining items are sorted by last used times. It is the "move to front
-method" again, only moving to the top of items with the same ranks.
-
-Further tweaks are not useful. Experiments show that in our domain (file and
-folder history) many items in this group are never used again. In Vessel
-they eventually become aged first and removed from tracking later.
+method" again, only moving to the top of items having the same ranks.
 
 ## Is it good?
 
