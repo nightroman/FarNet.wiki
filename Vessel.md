@@ -3,16 +3,16 @@ Vessel is the FarNet module for Far Manager providing heuristically improved
 file and folder history lists (smart histories, self-organizing lists) and
 related UI tools for opening files, navigating to folders, and etc.
 
-See the details about the module in its [README](https://github.com/nightroman/FarNet/blob/master/Vessel/README.md).
-
-This topic provides some technical details.
-
-The name originally comes from "**V**iew/**E**dit/**S**ave/**SEL**ect history".
-
 Vessel records history of file and folder operations invoked from their smart
 lists and uses this information for optimizing these lists. Items having more
 chances to be used soon are closer to the top. These chances are calculated
 during analysis of item use patterns in the past.
+
+The name originally comes from "**V**iew/**E**dit/**S**ave/**SEL**ect history".
+
+See the details about the module in its [README](https://github.com/nightroman/FarNet/blob/master/Vessel/README.md).
+
+This topic provides some technical information.
 
 ## Self-organizing lists
 
@@ -70,8 +70,7 @@ How training comparison works. For each history record X we build the smart
 list sorted by ranks and the normal list sorted by times. The lists are built
 from the previous items in history. And we know that the next item to be used
 is X. So we compare this item positions in lists. In most cases the ranked list
-wins, i.e. the item is much closer to the top of the ranked list. Normally
-there are just a few losers with not that significant position shift.
+wins, i.e. the item is much closer to the top of the ranked list.
 
 It is worth to mention that in the beginning of history records the gain is low
 and the lists are basically sorted by times. But the more you use these lists
