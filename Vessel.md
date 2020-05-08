@@ -7,7 +7,7 @@ See the details about the module in its [README](https://github.com/nightroman/F
 
 This topic provides some technical details.
 
-The module name originally comes from **V**iew/**E**dit/**S**ave/**SEL**ect.
+The name originally comes from "**V**iew/**E**dit/**S**ave/**SEL**ect history".
 
 Vessel records history of file and folder operations invoked from their smart
 lists and uses this information for optimizing these lists. Items having more
@@ -37,12 +37,12 @@ This is the "move to front method".
 
 **Rank 1**
 
-Older items are sorted by evidences of using in then past for approximately
-same idle times as the item has now. The whole time line is split in several
+Older items are sorted by evidences of using them the past for approximately
+same idle times as items have now. The whole time line is split in several
 spans on logarithmic scale (4, 8, 16, 32... hours).
 
-For the given item idle time, we get its span `log2(idle hours)` and count
-recorded item uses in this span. This count is the rank used for sorting.
+For the given item idle time we get its span `log2(idle hours)` and count
+recorded item uses for this span. This count is the rank used for sorting.
 
 **Rank 3**
 
@@ -51,8 +51,9 @@ literal use counts are not effective. Imagine one day an item was used many
 times and then became not used (very typical scenario). We do not want such
 items to be prioritized.
 
-So we count and compare different days when an item was used. For our
-application this method looks more practically useful, per experiments.
+So we count and compare the number of days when an item was used at least once.
+For our application this looks more practically useful, intuitively and per
+experiments.
 
 **Rank 4**
 
@@ -80,24 +81,25 @@ It is worth to mention that in the beginning of history records the gain is low
 and the lists are basically sorted by times. But the more you use these lists
 the smarter they become.
 
-## Evidence map
+## "Evidence map"
 
 The following picture represents a snapshot of history records. The axis X is
-items (files or folders). The axis Y is the logarithmic time (`log2(hours)`).
-Dots are recorded uses of items with their idle times, i.e. times since the
-previous uses.
+items (files or folders). The axis Y is the logarithmic time (`log2(hours)`)
+and idle spans. Dots are recorded uses of items with their idle times, i.e.
+times since the previous uses.
 
-We can see that different items exhibits different use patterns. These patterns
+We can see that different items exhibit different use patterns. These patterns
 are taken into account by the proposed ranking. Note that item priorities may
-increase over time even if they remain not used. For example, if an item is
+increase over time even if items remain not used. For example, if an item is
 used somewhat daily or weekly then it will have higher priority somewhat daily
-or weekly and lower priority in idle time spans between.
+or weekly and lower priority in the spans between.
 
 ![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/Vessel-1.png)
 
-## Old model with parameters
+## Old parametric model
 
 The following picture is just the research history. It represents training
-results of once used parametric model with two factors.
+results of the originally used less effective parametric model with two
+factors.
 
 ![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/Vessel.gif)
