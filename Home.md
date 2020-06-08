@@ -8,17 +8,22 @@ tools it provides the console command line, file viewer, and text editor with
 syntax highlighting.
 
 Far Manager is also the platform for numerous plugins. Plugins can be created
-using its C and Pascal API or using wrappers which allow development in other
-languages.
+using its C and Pascal API or using wrappers for other languages.
 
-FarNet is such a wrapper. It exposes the .NET API in object oriented way and
-provides the runtime infrastructure for its modules.
+FarNet is such a wrapper. It provides the object oriented .NET API and the
+runtime infrastructure for FarNet modules.
 
-PowerShellFar implements the Windows PowerShell host and turns Far Manager into
-the console based integrated scripting environment. FSharpFar provides F#
-interactive and editor services. Other modules are various tools.
+Major modules:
 
-----
+- *PowerShellFar* implements the Windows PowerShell host and turns Far Manager
+  into the unique console based integrated scripting environment.
+- *FSharpFar* provides the complete F# scripting tool set portable with Far
+  Manager. F# scripts may run in Far Manager and use FarNet API or without
+  Far Manager by the included *fsx.exe* tool.
+
+Other modules are various tools.
+
+## FarNet resources
 
 * [Far Manager](https://en.wikipedia.org/wiki/Far_Manager)
 
@@ -52,3 +57,17 @@ PowerShell modules
 For building FarNet on your own
 
 * [[How to build FarNet]]
+
+## Performance
+
+You may reduce loading times of FarNet assemblies, especially FSharpFar and its fsx.exe,
+by the following PowerShell commands using [Invoke-Ngen.ps1](https://www.powershellgallery.com/packages/Invoke-Ngen).
+It is recommended to exit Far Manager before, but not required.
+
+```powershell
+# get the script once
+Install-Script Invoke-Ngen
+
+# run after updates
+Invoke-Ngen -Directory <far-home> -Recurse
+```
