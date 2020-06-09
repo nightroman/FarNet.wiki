@@ -49,6 +49,10 @@ PowerShell modules
 * [FarLite](https://github.com/nightroman/FarLite/blob/master/README.md) - LiteDB browser
 * [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md) - MongoDB browser
 
+FSharpFar packages
+
+* [FarNet.FSharp.PowerShell](https://github.com/nightroman/FarNet.FSharp.PowerShell) - F# friendly PowerShell extension
+
 *HelpDown* - tools for composing Far Manager help in markdown
 
 * [HtmlToFarHelp](https://github.com/nightroman/FarNet/tree/master/HelpDown/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
