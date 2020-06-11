@@ -51,6 +51,7 @@ PowerShell modules
 
 FSharpFar packages
 
+* [FarNet.FSharp.Charting](https://github.com/nightroman/FarNet.FSharp.Charting) - FarNet friendly FSharp.Charting extension
 * [FarNet.FSharp.PowerShell](https://github.com/nightroman/FarNet.FSharp.PowerShell) - F# friendly PowerShell extension
 
 *HelpDown* - tools for composing Far Manager help in markdown
