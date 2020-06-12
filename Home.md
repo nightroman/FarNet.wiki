@@ -30,8 +30,8 @@ Other modules are various tools.
 Development framework and modules
 
 * [[FarNet]] - .NET API for Far Manager and the platform for modules
-* [[PowerShellFar]] - Windows PowerShell host, scripts, modules
-* [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md) - F# interactive, scripting, and editor services
+* [[PowerShellFar]] - Windows PowerShell host, scripts, modules <sup>(1)</sup>
+* [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md) - F# interactive, scripting, and editor services <sup>(2)</sup>
 
 Utility modules
 
@@ -42,16 +42,17 @@ Utility modules
 * [[Vessel]] - Smart history of files and folders
 * [[Drawer]] - Editor color drawers
 
-PowerShell modules
+<sup>(1)</sup> PowerShell modules
 
 * [FarDescription](https://github.com/nightroman/FarDescription/blob/master/README.md) - Descriptions of files and directories
 * [FarGit](https://gist.github.com/nightroman/1d4806e4bcd2fae1b852) - Interactive Git commands
 * [FarLite](https://github.com/nightroman/FarLite/blob/master/README.md) - LiteDB browser
 * [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md) - MongoDB browser
 
-FSharpFar packages
+<sup>(2)</sup> FSharpFar packages
 
 * [FarNet.FSharp.Charting](https://github.com/nightroman/FarNet.FSharp.Charting) - FarNet friendly FSharp.Charting extension
+* [FarNet.FSharp.Data](https://github.com/nightroman/FarNet.FSharp.Data) - FSharp.Data package for FarNet.FSharpFar
 * [FarNet.FSharp.PowerShell](https://github.com/nightroman/FarNet.FSharp.PowerShell) - F# friendly PowerShell extension
 
 *HelpDown* - tools for composing Far Manager help in markdown
