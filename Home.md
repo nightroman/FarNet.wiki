@@ -55,6 +55,10 @@ Utility modules
 * [FarNet.FSharp.Data](https://github.com/nightroman/FarNet.FSharp.Data) - FSharp.Data package for FarNet.FSharpFar
 * [FarNet.FSharp.PowerShell](https://github.com/nightroman/FarNet.FSharp.PowerShell) - F# friendly PowerShell extension
 
+Scripting in JavaScript
+
+* [ClearScript](https://github.com/nightroman/ClearScript) - experimental working concept
+
 *HelpDown* - tools for composing Far Manager help in markdown
 
 * [HtmlToFarHelp](https://github.com/nightroman/FarNet/tree/master/HelpDown/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
