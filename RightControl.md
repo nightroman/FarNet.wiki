@@ -10,6 +10,4 @@ words, and etc. Examples: Visual Studio, Word, WordPad.
 
 Distributed as the NuGet package [FarNet.RightControl](https://www.nuget.org/packages/FarNet.RightControl)
 
-- [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
-
-----
+- [How to download and install](https://github.com/nightroman/FarNet#readme)

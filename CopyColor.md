@@ -9,6 +9,4 @@ Outlook, and some other editors. Not all editors support this format.
 
 Distributed as the NuGet package [FarNet.CopyColor](https://www.nuget.org/packages/FarNet.CopyColor)
 
-- [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
-
-----
+- [How to download and install](https://github.com/nightroman/FarNet#readme)

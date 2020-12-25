@@ -10,7 +10,7 @@ It provides the following editor color tools, drawers:
 
 Distributed as the NuGet package [FarNet.Drawer](https://www.nuget.org/packages/FarNet.Drawer)
 
-- [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
+- [How to download and install](https://github.com/nightroman/FarNet#readme)
 
 ---
 
@@ -18,5 +18,3 @@ Here is the screenshot with both drawers in action. *Current word* highlights
 occurrences of the current "SplitPipeline". *Fixed column* shows the column 72.
 
 ![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/Drawer.png)
-
----

@@ -13,7 +13,7 @@ FarNet, as the platform for .NET modules, is installed in the first place.
 
 Distributed as the NuGet package [FarNet](https://www.nuget.org/packages/FarNet)
 
-- [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
+- [How to download and install](https://github.com/nightroman/FarNet#readme)
 
 ---
 ### FarNet API
@@ -120,5 +120,3 @@ type FSharpTool () =
 
 * The same module as above but written in F#.
 * With FSharpFar this code can be used as a script.
-
----

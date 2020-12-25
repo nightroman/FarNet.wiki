@@ -10,7 +10,7 @@ OpenOffice and several popular web browsers. Dictionaries can be found at
 
 Distributed as the NuGet package [FarNet.RightWords](https://www.nuget.org/packages/FarNet.RightWords)
 
-- [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
+- [How to download and install](https://github.com/nightroman/FarNet#readme)
 
 ---
 ### Features

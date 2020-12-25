@@ -7,7 +7,7 @@ into the console based PowerShell integrated scripting environment.
 
 Distributed as the NuGet package [FarNet.PowerShellFar](https://www.nuget.org/packages/FarNet.PowerShellFar)
 
-- [How to download and install](https://raw.githubusercontent.com/nightroman/FarNet/master/Install-FarNet.en.txt)
+- [How to download and install](https://github.com/nightroman/FarNet#readme)
 
 ---
 
