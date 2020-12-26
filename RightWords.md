@@ -28,6 +28,6 @@ the correction suggestion menu:
 
 ---
 
-[1]: http://nhunspell.sourceforge.net
+[1]: https://www.nuget.org/packages/NHunspell/
 [2]: http://en.wikipedia.org/wiki/Hunspell
 [3]: http://wiki.services.openoffice.org/wiki/Dictionaries
