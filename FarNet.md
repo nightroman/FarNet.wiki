@@ -11,9 +11,8 @@ FarNet, as the platform for .NET modules, is installed in the first place.
 
 ---
 
-Distributed as the NuGet package [FarNet](https://www.nuget.org/packages/FarNet)
-
-- [How to download and install](https://github.com/nightroman/FarNet#readme)
+How to install and update FarNet and modules:\
+https://github.com/nightroman/FarNet#readme
 
 ---
 ### FarNet API
@@ -59,7 +58,7 @@ The steps to perform in order to create a module and see how it works:
 
 "Hello" in C#, shown as the item "Hello" in Far Manager plugin menus (<kbd>F11</kbd>)
 
-```CSharp
+```csharp
 using System;
 using FarNet;
 
@@ -76,12 +75,12 @@ public class Hello : ModuleTool
 
 The same in F#
 
-```FSharp
+```fsharp
 module Test
 open FarNet
 
-[<System.Runtime.InteropServices.Guid("cc0ecb2f-552a-4fe4-90f0-227077386890")>]
 [<ModuleTool(Name = "Hello.F#", Options = ModuleToolOptions.AllMenus)>]
+[<Guid("cc0ecb2f-552a-4fe4-90f0-227077386890")>]
 type FSharpTool () =
     inherit ModuleTool ()
     override __.Invoke (_, e) =
