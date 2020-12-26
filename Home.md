@@ -1,5 +1,6 @@
+<img src="https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/FarNetLogo.png" align="right"/>
 
-# ![FarNet](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/FarNetLogo.png) FarNet Wiki
+# FarNet Wiki
 
 FarNet is the Far Manager platform for .NET modules, Windows PowerShell, and F#.
 
@@ -35,11 +36,12 @@ Development framework and modules
 
 Utility modules
 
-* [[RightWords]] - Spell-checker and thesaurus in editors and editor controls
+* [EditorKit](https://github.com/nightroman/FarNet/blob/master/EditorKit/README.md) - Uses [EditorConfig](https://editorconfig.org) files for editor configuration
 * [[FolderChart]] - Folder item sizes in a chart with some interaction
 * [[RightControl]] - Makes editor actions to work like in other editors
-* [[CopyColor]] - Copy text with syntax highlighting to clipboard
+* [[RightWords]] - Spell-checker and thesaurus in editors and editor controls
 * [[Vessel]] - Smart history of files and folders
+* [[CopyColor]] - Copy text with syntax highlighting to clipboard
 * [[Drawer]] - Editor color drawers
 
 <sup>(1)</sup> PowerShell modules

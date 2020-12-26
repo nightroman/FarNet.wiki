@@ -4,10 +4,12 @@
 * [[FarNet module template]]
 * [[PowerShellFar]]
 * [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md)
-* [[RightWords]]
+* [EditorKit](https://github.com/nightroman/FarNet/blob/master/EditorKit/README.md)
 * [[FolderChart]]
+* [[RightWords]]
 * [[RightControl]]
-* [[CopyColor]]
 * [[Vessel]]
+* [[CopyColor]]
 * [[Drawer]]
+* [FarLite](https://github.com/nightroman/FarLite/blob/master/README.md)
 * [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md)
