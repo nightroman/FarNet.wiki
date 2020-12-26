@@ -95,10 +95,11 @@ type FSharpTool () =
 
 * Escapes and unescapes \ and " in editor selection with \
 
-[EditorKit](https://github.com/nightroman/FarNet/tree/master/Modules/EditorKit)
+[EditorKit](https://github.com/nightroman/FarNet/tree/master/EditorKit)
 
+* Supports `.editorconfig` files
 * Trims line ends on saving a file
-* Sets tabs expansion mode to *All* for some files
+* Sets tabs expansion mode and indentation size
 
 [FarNet.Demo](https://github.com/nightroman/FarNet/tree/master/Modules/FarNet.Demo)
 
