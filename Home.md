@@ -46,10 +46,10 @@ Utility modules
 
 <sup>(1)</sup> PowerShell modules
 
-* [FarDescription](https://github.com/nightroman/FarDescription/blob/master/README.md) - Descriptions of files and directories
-* [FarGit](https://gist.github.com/nightroman/1d4806e4bcd2fae1b852) - Interactive Git commands
-* [FarLite](https://github.com/nightroman/FarLite/blob/master/README.md) - LiteDB browser
-* [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md) - MongoDB browser
+* [FarDescription](https://github.com/nightroman/FarDescription#readme) - Descriptions of files and directories
+* [FarGit](https://github.com/nightroman/FarGit#readme) - Git tools for Far Manager
+* [FarLite](https://github.com/nightroman/FarLite#readme) - LiteDB browser
+* [FarMongo](https://github.com/nightroman/FarMongo#readme) - MongoDB browser
 
 <sup>(2)</sup> FSharpFar packages
 
