@@ -64,7 +64,7 @@ Scripting in JavaScript
 *HelpDown* - tools for composing Far Manager help in markdown
 
 * [HtmlToFarHelp](https://github.com/nightroman/FarNet/tree/master/HelpDown/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
-* [MarkdownToHtml](https://www.nuget.org/packages/MarkdownToHtml) - *Obsolete, use Pandoc instead*
+* MarkdownToHtml - *Obsolete, removed, use Pandoc instead*
 
 For building FarNet on your own
 

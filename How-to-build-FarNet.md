@@ -1,7 +1,7 @@
 
 **Prerequisites**
 
-- Microsoft Visual Studio 2019 with C++/CLI tools installed.
+- Microsoft Visual Studio 2022 with C++/CLI tools installed.
 - Far Manager in `C:\Bin\Far\x64` or `C:\Bin\Far\Win32`.
 - [Invoke-Build](https://github.com/nightroman/Invoke-Build) for build automation.
 
