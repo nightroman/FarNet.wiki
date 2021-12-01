@@ -1,6 +1,6 @@
 ## Retired FarNet.Settings
 
-FarNet 5.6.0
+(FarNet 5.6.0)
 
 Old settings based on `System.Configuration`, `.resources` files, edited in panels, are retired.
 The namespace `FarNet.Settings` and all its types and `FarNet.Settings.dll` are gone.
@@ -17,6 +17,8 @@ Modules use/implement `FarNet.ModuleSettings` from the main `FarNet.dll`.
 - XML files are easy for other tools
 
 **How to get data from old .resources files**
+
+Sample PowerShell script (replace the file path with yours):
 
 ```powershell
 $path = "$env:FARHOME\FarNet\Modules\FarNet.Demo\FarNet.Demo.resources"
