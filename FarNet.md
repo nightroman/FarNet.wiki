@@ -22,7 +22,6 @@ are standard .NET assemblies (.dll) with references to:
 
 - *Far Manager\FarNet\FarNet.dll* - required, FarNet API
 - *Far Manager\FarNet\FarNet.Tools.dll* - optional, helper tools
-- *Far Manager\FarNet\FarNet.Settings.dll* - optional, module settings
 
 FarNet API documentation is included to the package as *FarNetApi.chm*.
 
