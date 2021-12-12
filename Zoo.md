@@ -2,7 +2,7 @@
 
 `%FARPROFILE%\FarNet`: new `FarNet.xml` replaces old `<Module>\FarNet.binary` files.
 
-This file is maintained by F9 \ Options \ Plugin configuration \ FarNet.
+This file is maintained by Options \ Plugin configuration \ FarNet.
 
 [Import-Binary.ps1]: https://github.com/nightroman/PowerShelf/blob/master/Import-Binary.ps1
 
