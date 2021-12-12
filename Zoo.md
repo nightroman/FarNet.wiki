@@ -1,13 +1,13 @@
 ## FarNet 5.7.0 modules configuration
 
-`%FARPROFILE%\FarNet`: new `FarNet.xml` replaces old `<Module>\FarNet.binary` files.
+`%FARPROFILE%\FarNet`: new single file `FarNet.xml` replaces old `<Module>\FarNet.binary` files.
 
-This file is maintained by Options \ Plugin configuration \ FarNet.
+This file data are maintained by Options \ Plugin configuration \ FarNet.
 
 [Import-Binary.ps1]: https://github.com/nightroman/PowerShelf/blob/master/Import-Binary.ps1
 
 To resurrect some data like complex masks for editors or drawers,
-you may use the PowerShell script [Import-Binary.ps1] and
+you may use the PowerShell script [Import-Binary.ps1] and command:
 
     (Import-Binary.ps1 FarNet.binary).Values
 
