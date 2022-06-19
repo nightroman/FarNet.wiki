@@ -1,6 +1,6 @@
 ﻿
 Vessel is the FarNet module for Far Manager providing heuristically improved
-history lists (smart histories, self-organizing lists) and tools for opening
+history lists (smart jump lists, self-organizing lists) and tools for opening
 files, navigating to folders, invoking commands.
 
 Vessel records history of operations invoked from smart lists and uses this
@@ -51,14 +51,14 @@ It is the "move to front" method again, only moving to the top of same groups.
 ## Is it good?
 
 It is good. It is not necessarily optimal. But it is much better than sorting
-by last used times. This claim is supported by test numbers. Use Vessel "Train
-history" and "Train folders" commands in order to estimate the gain.
+by last used times. This claim is supported by tests comparing smart histories
+with simple.
 
-How training comparison works. For each history record X we build the smart
-list sorted by ranks and the normal list sorted by times. The lists are built
-from the previous items in history and we know that the next item to be used
-is X. So we compare the item positions in two lists. In most cases the ranked
-list wins, i.e. the item is much closer to the top of the smart list.
+How test comparison works. For each history record X we build the smart list
+sorted by ranks and the normal list sorted by times. The lists are built from
+the previous items in history and we know that the next item to be used is X.
+So we compare the item positions in two lists. In most cases the ranked list
+wins, i.e. the item is much closer to the top of the smart list.
 
 It is worth to mention that in the beginning of history records the gain is low
 and smart lists are basically sorted by times. But the more you use these lists
@@ -67,20 +67,20 @@ the smarter they become.
 ## "Evidence map"
 
 The following picture represents a snapshot of history records. The axis X is
-items (files or folders). The axis Y is the logarithmic time (`log2(hours)`),
-horizontal lines separate idle time spans. Dots are recorded uses of items.
+list items. The axis Y is the logarithmic time (`log2(hours)`), horizontal
+lines separate idle time spans. Dots are recorded uses of items.
 
-We can see that different items exhibit different use patterns. These patterns
-are taken into account by the proposed ranking. Note that item priorities may
-increase over time even if items are not used. An item becomes more expected
-when its idle time approaches its active span.
+Different items exhibit different use patterns. These patterns are taken into
+account by our ranking. Note that item priorities may increase over time even
+if items are not used. An item becomes more expected when its idle time
+approaches its active span.
 
 ![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/Vessel-1.png)
 
 ## Old parametric model
 
-The following picture is just the research history. It represents training
-results of the originally used less effective parametric model with two
-factors.
+The following picture is the research history. It represents training results
+of the old less effective parametric model with two factors. The white area
+shows the best factors.
 
 ![](https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/Vessel.gif)
