@@ -1,11 +1,11 @@
 ﻿
 PowerShellFar is one of the most powerful FarNet modules. It implements the
-Windows PowerShell host and provides supportive tools. It turns Far Manager
+PowerShell Core host and provides supportive tools. It turns Far Manager
 into the console based PowerShell integrated scripting environment.
 
 ---
 
-Distributed as the NuGet package [FarNet.PowerShellFar](https://www.nuget.org/packages/FarNet.PowerShellFar)
+NuGet package [FarNet.PowerShellFar](https://www.nuget.org/packages/FarNet.PowerShellFar)
 
 - [How to download and install](https://github.com/nightroman/FarNet#readme)
 

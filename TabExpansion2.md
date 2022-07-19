@@ -32,13 +32,13 @@ v5 native and TabExpansionPlusPlus `Register-ArgumentCompleter`.
 A completer is a script block with the following parameters
 
 ````powershell
-    param($commandName, $parameterName, $wordToComplete, $commandAst, $boundParameters)
+param($commandName, $parameterName, $wordToComplete, $commandAst, $boundParameters)
 ````
 
 It outputs one or more completion result objects created as
 
 ````powershell
-    New-Object System.Management.Automation.CompletionResult <completionText> [, <listItemText>, <resultType>, <toolTip>]
+New-Object System.Management.Automation.CompletionResult <completionText> [, <listItemText>, <resultType>, <toolTip>]
 ````
 
 For console completers the constructor with one argument is enough.
@@ -48,20 +48,20 @@ The result type is enum `[System.Management.Automation.CompletionResultType]`.
 In ISE this value defines icons shown in the drop down completion list.
 
 ````
-    Text,
-    History,
-    Command,
-    ProviderItem,
-    ProviderContainer,
-    Property,
-    Method,
-    ParameterName,
-    ParameterValue,
-    Variable,
-    Namespace,
-    Type,
-    Keyword,
-    DynamicKeyword
+Text,
+History,
+Command,
+ProviderItem,
+ProviderContainer,
+Property,
+Method,
+ParameterName,
+ParameterValue,
+Variable,
+Namespace,
+Type,
+Keyword,
+DynamicKeyword
 ````
 
 #### Register-InputCompleter
@@ -72,7 +72,7 @@ produce their own completion instead of standard.
 A completer is a script block with the following parameters
 
 ````powershell
-    param($ast, $tokens, $positionOfCursor, $options)
+param($ast, $tokens, $positionOfCursor, $options)
 ````
 
 It should return either nothing or `[System.Management.Automation.CommandCompletion]`
@@ -86,7 +86,7 @@ by previously invoked completers.
 A completer is a script block with the following parameters
 
 ````powershell
-    param($result, $ast, $tokens, $positionOfCursor, $options)
+param($result, $ast, $tokens, $positionOfCursor, $options)
 ````
 
 It should not output anything. Instead, it should process the input and alter

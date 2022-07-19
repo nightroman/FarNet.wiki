@@ -6,6 +6,14 @@ The name originally comes from "**V**iew/**E**dit/**S**ave/**SEL**ect history".
 
 See the details in [README](https://github.com/nightroman/FarNet/blob/master/Vessel/README.md).
 
+---
+
+NuGet package [FarNet.Vessel](https://www.nuget.org/packages/FarNet.Vessel)
+
+- [How to download and install](https://github.com/nightroman/FarNet#readme)
+
+---
+
 ## Research history
 
 The latest Vessel is based on prioritizing tracked items without any additional

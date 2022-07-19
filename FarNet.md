@@ -7,8 +7,6 @@ tedious programming is done internally.
 
 FarNet, as the platform for .NET modules, is installed in the first place.
 
-*.NET Core is not supported at the moment*, see [#16](https://github.com/nightroman/FarNet/issues/16).
-
 ---
 
 How to install and update FarNet and modules:\
@@ -17,18 +15,15 @@ https://github.com/nightroman/FarNet#readme
 ---
 ### FarNet API
 
-FarNet API exposes Far Manager object model for .NET modules. FarNet modules
-are standard .NET assemblies (.dll) with references to:
-
-- *Far Manager\FarNet\FarNet.dll* - required, FarNet API
-- *Far Manager\FarNet\FarNet.Tools.dll* - optional, helper tools
+FarNet API exposes Far Manager object model for .NET modules.
+FarNet modules are .NET assemblies (.dll) using *Far Manager\FarNet\FarNet.dll*.
 
 FarNet API documentation is included to the package as *FarNetApi.chm*.
 
 ---
 ### Create a module from FarNet.template
 
-With [.NET SDK] installed with Visual Studio 2017+ or manually, the easiest way
+With [.NET SDK] 6 installed with Visual Studio or manually, the easiest way
 to create module projects is using *FarNet.template* from the NuGet gallery.
 See [FarNet module template](https://github.com/nightroman/FarNet.template#readme) for the instructions.
 

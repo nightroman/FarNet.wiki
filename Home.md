@@ -16,7 +16,7 @@ runtime infrastructure for FarNet modules.
 
 Major modules:
 
-- *PowerShellFar* implements the Windows PowerShell host and turns Far Manager
+- *PowerShellFar* implements the PowerShell Core host and turns Far Manager
   into the unique console based integrated scripting environment.
 - *FSharpFar* provides the complete F# scripting tool set portable with Far
   Manager. F# scripts may run in Far Manager and use FarNet API or without
@@ -31,7 +31,7 @@ Other modules are various tools.
 Development framework and modules
 
 * [[FarNet]] - .NET API for Far Manager and the platform for modules
-* [[PowerShellFar]] - Windows PowerShell host, scripts, modules <sup>(1)</sup>
+* [[PowerShellFar]] - PowerShell Core host, scripts, modules <sup>(1)</sup>
 * [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md) - F# interactive, scripting, and editor services <sup>(2)</sup>
 
 Utility modules
@@ -39,7 +39,7 @@ Utility modules
 * [EditorKit](https://github.com/nightroman/FarNet/blob/master/EditorKit/README.md) - Uses [EditorConfig](https://editorconfig.org) files for editor configuration
 * [[FolderChart]] - Folder item sizes in a chart with some interaction
 * [[RightControl]] - Makes editor actions to work like in other editors
-* [[RightWords]] - Spell-checker and thesaurus in editors and editor controls
+* [[RightWords]] - Spell-checker in editors and editor controls
 * [[Vessel]] - Smart history of files and folders
 * [[CopyColor]] - Copy text with syntax highlighting to clipboard
 * [[Drawer]] - Editor color drawers
@@ -69,17 +69,3 @@ Scripting in JavaScript
 For building FarNet on your own
 
 * [[How to build FarNet]]
-
-## Performance
-
-You may reduce loading times of FarNet assemblies, especially FSharpFar and its fsx.exe,
-by the following PowerShell commands using [Invoke-Ngen.ps1](https://www.powershellgallery.com/packages/Invoke-Ngen).
-It is recommended to exit Far Manager before, but not required.
-
-```powershell
-# get the script once
-Install-Script Invoke-Ngen
-
-# run after updates
-Invoke-Ngen -Directory <far-home> -Recurse
-```

@@ -1,14 +1,14 @@
 ﻿
 Drawer is the FarNet module for Far Manager.
 
-It provides the following editor color tools, drawers:
+The module provides the following editor color drawers:
 
-* *Current word* highlights occurrences of the current word in the editor.
-* *Fixed column* highlights the specified column (80 by default).
+* `Current word` - colors occurrences of the current word.
+* `Fixed column` - colors custom columns (80, 120 by default).
 
 ---
 
-Distributed as the NuGet package [FarNet.Drawer](https://www.nuget.org/packages/FarNet.Drawer)
+NuGet package [FarNet.Drawer](https://www.nuget.org/packages/FarNet.Drawer)
 
 - [How to download and install](https://github.com/nightroman/FarNet#readme)
 
