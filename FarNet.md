@@ -114,3 +114,8 @@ type FSharpTool () =
 
 * The same module as above but written in F#.
 * With FSharpFar this code can be used as a script.
+
+[IronPythonFar](https://github.com/nightroman/FarNet/tree/master/Modules/IronPythonFar)
+
+* Scripting in Python using IronPython 3.
+* It is simple but may be useful for Python developers.
