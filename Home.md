@@ -57,13 +57,13 @@ Utility modules
 * [FarNet.FSharp.Data](https://github.com/nightroman/FarNet.FSharp.Data) - FSharp.Data package for FarNet.FSharpFar
 * [FarNet.FSharp.PowerShell](https://github.com/nightroman/FarNet.FSharp.PowerShell) - F# friendly PowerShell extension
 
-Scripting in Python
-
-* [IronPythonFar](https://github.com/nightroman/FarNet/tree/master/Modules/IronPythonFar) - prototype module
-
 Scripting in JavaScript
 
-* [ClearScript](https://github.com/nightroman/ClearScript) - experimental working concept
+* [JavaScriptFar](https://github.com/nightroman/FarNet/tree/master/Modules/JavaScriptFar) - demo module for JavaScript
+
+Scripting in Python
+
+* [IronPythonFar](https://github.com/nightroman/FarNet/tree/master/Modules/IronPythonFar) - prototype module for Python
 
 *HelpDown* - tools for composing Far Manager help in markdown
 
