@@ -59,7 +59,7 @@ Utility modules
 
 Scripting in JavaScript
 
-* [JavaScriptFar](https://github.com/nightroman/FarNet/tree/master/Modules/JavaScriptFar) - demo module for JavaScript
+* [JavaScriptFar](https://github.com/nightroman/FarNet/tree/master/JavaScriptFar) - demo module for JavaScript
 
 Scripting in Python
 
