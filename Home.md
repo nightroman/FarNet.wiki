@@ -30,7 +30,7 @@ Other modules are various tools.
 
 Development framework and modules
 
-* [[FarNet]] - .NET API for Far Manager and the platform for modules
+* [[FarNet]] - .NET API for Far Manager and platform for modules
 * [[PowerShellFar]] - PowerShell Core host, scripts, modules <sup>(1)</sup>
 * [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar#readme) - F# interactive, scripting, and editor services <sup>(2)</sup>
 * [JavaScriptFar](https://github.com/nightroman/FarNet/tree/master/JavaScriptFar#readme) - scripting in JavaScript
