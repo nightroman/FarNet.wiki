@@ -1,3 +1,6 @@
+[FSharpFar]: https://github.com/nightroman/FarNet/blob/master/FSharpFar#readme
+[JavaScriptFar]: https://github.com/nightroman/FarNet/tree/master/JavaScriptFar#readme
+
 <img src="https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/FarNetLogo.png" align="right"/>
 
 # FarNet Wiki
@@ -16,24 +19,25 @@ runtime infrastructure for FarNet modules.
 
 Major modules:
 
-- *PowerShellFar* implements the PowerShell Core host and turns Far Manager
+- [[PowerShellFar]] implements the PowerShell Core host and turns Far Manager
   into the unique console based integrated scripting environment.
-- *FSharpFar* provides the complete F# scripting tool set portable with Far
+- [FSharpFar] provides the complete F# scripting tool set portable with Far
   Manager. F# scripts may run in Far Manager and use FarNet API or without
   Far Manager by the included *fsx.exe* tool.
-
-Other modules are various tools.
+- [JavaScriptFar] runs JavaScript scripts in .NET with FarNet API for Far
+  Manager. The module is built with Microsoft ClearScript and Google V8
+  JavaScript engine.
 
 ## FarNet resources
 
 * [Far Manager](https://en.wikipedia.org/wiki/Far_Manager)
 
-Development framework and modules
+Programming framework and modules
 
 * [[FarNet]] - .NET API for Far Manager and platform for modules
 * [[PowerShellFar]] - PowerShell Core host, scripts, modules <sup>(1)</sup>
-* [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar#readme) - F# interactive, scripting, and editor services <sup>(2)</sup>
-* [JavaScriptFar](https://github.com/nightroman/FarNet/tree/master/JavaScriptFar#readme) - scripting in JavaScript
+* [FSharpFar] - F# interactive, scripting, and editor services <sup>(2)</sup>
+* [JavaScriptFar] - scripting in JavaScript with V8 engine
 
 Utility modules
 
