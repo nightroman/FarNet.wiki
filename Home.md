@@ -49,6 +49,10 @@ Utility modules
 * [[CopyColor]] - Copy text with syntax highlighting to clipboard
 * [[Drawer]] - Editor color drawers
 
+Library packages
+
+* [FarNet.ScottPlot](https://github.com/nightroman/FarNet.ScottPlot) - ScottPlot for .NET modules and scripts in PowerShell, JavaScript, F#
+
 <sup>(1)</sup> PowerShell modules
 
 * [FarDescription](https://github.com/nightroman/FarDescription#readme) - Descriptions of files and directories
@@ -56,7 +60,7 @@ Utility modules
 * [FarLite](https://github.com/nightroman/FarLite#readme) - LiteDB browser
 * [FarMongo](https://github.com/nightroman/FarMongo#readme) - MongoDB browser
 
-<sup>(2)</sup> FSharpFar packages
+<sup>(2)</sup> FSharpFar library packages
 
 * [FarNet.FSharp.Charting](https://github.com/nightroman/FarNet.FSharp.Charting) - FarNet friendly FSharp.Charting extension
 * [FarNet.FSharp.Data](https://github.com/nightroman/FarNet.FSharp.Data) - FSharp.Data package for FarNet.FSharpFar
