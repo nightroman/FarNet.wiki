@@ -5,13 +5,13 @@
 
 # FarNet Wiki
 
-FarNet is the Far Manager platform for .NET modules, Windows PowerShell, and F#.
+FarNet is the Far Manager platform for .NET modules and scripting in PowerShell, F#, JavaScript.
 
 Far Manager is a file manager for Microsoft Windows. In addition to file system
 tools it provides the console command line, file viewer, and text editor with
 syntax highlighting.
 
-Far Manager is also the platform for numerous plugins. Plugins can be created
+Far Manager is also the platform for numerous plugins. Plugins may be created
 using its C and Pascal API or using wrappers for other languages.
 
 FarNet is such a wrapper. It provides the object oriented .NET API and the
