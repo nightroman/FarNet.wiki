@@ -13,39 +13,67 @@ How to install and update FarNet and modules:\
 https://github.com/nightroman/FarNet#readme
 
 ---
-### FarNet API
+### FarNet modules
 
-FarNet API exposes Far Manager object model for .NET modules.
-FarNet modules are .NET assemblies (.dll) using *Far Manager\FarNet\FarNet.dll*.
+FarNet modules are .NET assemblies using FarNet API provided by `%FARHOME%\FarNet\FarNet.dll`.
 
-FarNet API documentation is included to the package as *FarNetApi.chm*.
+FarNet API documentation is included as `FarNetApi.chm`.
 
 ---
 ### Create a module from FarNet.template
 
 With [.NET SDK] 6 installed with Visual Studio or manually, the easiest way
-to create module projects is using *FarNet.template* from the NuGet gallery.
+to create module projects is using `FarNet.template` from the NuGet gallery.
 See [FarNet module template](https://github.com/nightroman/FarNet.template#readme) for the instructions.
 
-Note that projects created from the template can be used for development and
-debugging in VSCode as well as in Visual Studio.
+Projects created from the template can be used for development and debugging in
+VSCode as well as in Visual Studio.
 
 With the template you avoid several manual steps described next.
 
 ---
 ### Create a module manually
 
-The steps to perform in order to create a module and see how it works:
+The steps to create a module and see how it works:
 
-- In Visual Studio create a .NET class library project *Hello*.
-- Add a reference to *"Far Manager\FarNet\FarNet.dll"*.
+- In Visual Studio create a .NET class library project `Hello`.
+- Add a reference to `%FARHOME%\FarNet\FarNet.dll`.
 - Create the class `Hello` (see examples below).
-- Compile the assembly *Hello.dll*.
-- Create the module folder *"Far Manager\FarNet\Modules\Hello"*.
-- Copy *"Hello.dll"* to the module folder.
+- Compile the assembly `Hello.dll`.
+- Create the module folder `%FARHOME%\FarNet\Modules\Hello`.
+- Copy `Hello.dll` to the module folder.
 - Start (restart) Far Manager.
-- Open the plugin menu (<kbd>F11</kbd>), see the item *"Hello..."*.
-- Select the item, it shows a dialog box with *"Hello..."*.
+- Open the plugin menu (<kbd>F11</kbd>), see the item `Hello...`.
+- Select the item, it shows a dialog box with `Hello...`.
+
+---
+### Two module kinds
+
+**Simple modules**
+
+The above steps create a simple module. It is usually a single assembly with no
+included dependencies, i.e. other assemblies copied to the module folder. And
+the module folder does not contain the file `<Module>.deps.json`.
+
+Simple modules are loaded by `Assembly.LoadFrom` with a simple assembly resolver.
+
+Simple modules with included dependencies often work fine, too. But the
+assembly resolver may choose an assembly with the same name from another
+module. This may or may not work well depending on assembly versions.
+
+**Modern modules**
+
+These modules are loaded using `AssemblyLoadContext` when `<Module>.deps.json` exists.
+
+ALC way is more reliable, dependencies are resolved by the deps files.
+Also, in theory it is possible to unload ALC modules (cool but not yet).
+
+How to build:
+
+- in a project file add `<EnableDynamicLoading>true</EnableDynamicLoading>`
+- check project dependencies: nuget / projects, private (included) or not
+- post-build publish to the module directory using `dotnet publish`
+- keep all generated json files for loading with ALC
 
 ---
 ### Sample code
@@ -56,8 +84,7 @@ The steps to perform in order to create a module and see how it works:
 using System;
 using FarNet;
 
-[System.Runtime.InteropServices.Guid("f584e496-b801-4df3-be4f-2848d3a6e77c")]
-[ModuleTool(Name = "Hello.C#", Options = ModuleToolOptions.AllMenus)]
+[ModuleTool(Name = "Hello.C#", Options = ModuleToolOptions.AllMenus, Id = "f584e496-b801-4df3-be4f-2848d3a6e77c")]
 public class Hello : ModuleTool
 {
     public override void Invoke(object sender, ModuleToolEventArgs e)
@@ -73,8 +100,7 @@ The same in F#
 module Test
 open FarNet
 
-[<ModuleTool(Name = "Hello.F#", Options = ModuleToolOptions.AllMenus)>]
-[<Guid("cc0ecb2f-552a-4fe4-90f0-227077386890")>]
+[<ModuleTool(Name = "Hello.F#", Options = ModuleToolOptions.AllMenus, Id = "cc0ecb2f-552a-4fe4-90f0-227077386890")>]
 type FSharpTool () =
     inherit ModuleTool ()
     override __.Invoke (_, e) =
@@ -98,7 +124,7 @@ type FSharpTool () =
 
 * Host class (not pre-loaded)
 * Menu tool class (all areas)
-* Command class (prefix *Demo:*)
+* Command class (prefix `Demo:`)
 * Explorer class (.resources panel)
 * Settings classes (various settings)
 * Module help files (.hlf, English and Russian)
