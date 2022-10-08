@@ -13,17 +13,17 @@ How to install and update FarNet and modules:\
 https://github.com/nightroman/FarNet#readme
 
 ---
-### FarNet modules
+### FarNet modules and scripts
 
-FarNet modules are .NET assemblies using FarNet API provided by `%FARHOME%\FarNet\FarNet.dll`.
+FarNet modules and scripts are .NET assemblies using FarNet API provided by `%FARHOME%\FarNet\FarNet.dll`.
 
 FarNet API documentation is included as `FarNetApi.chm`.
 
 ---
-### Create a module from FarNet.template
+### Create projects from FarNet.template
 
 With [.NET SDK] 6 installed with Visual Studio or manually, the easiest way
-to create module projects is using `FarNet.template` from the NuGet gallery.
+to create module and script projects is using `FarNet.template` from the NuGet gallery.
 See [FarNet module template](https://github.com/nightroman/FarNet.template#readme) for the instructions.
 
 With the template you avoid several manual steps described next.
@@ -105,7 +105,18 @@ type FSharpTool() =
 ```
 
 ---
-### More samples
+### FarNet scripts
+
+FarNet scripts are alternatives to modules, usual assemblies with almost usual methods.
+See [README](https://github.com/nightroman/FarNet/tree/master/FarNet#readme) for details.
+
+Sample scripts:
+
+- [C# sample, more details](https://github.com/nightroman/FarNet/tree/master/Modules/Script)
+- [F# sample, very basic](https://github.com/nightroman/FarNet/tree/master/Modules/ScriptFS)
+
+---
+### Module samples
 
 [Backslash](https://github.com/nightroman/FarNet/tree/master/Modules/Backslash)
 
