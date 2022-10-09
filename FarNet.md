@@ -107,13 +107,13 @@ type FSharpTool() =
 ---
 ### FarNet scripts
 
-FarNet scripts are alternatives to modules, usual assemblies with almost usual methods.
+FarNet scripts are usual assemblies with some methods designed as `fn:` commands.
 See [README](https://github.com/nightroman/FarNet/tree/master/FarNet#readme) for details.
 
 Sample scripts:
 
-- [C# sample, more details](https://github.com/nightroman/FarNet/tree/master/Modules/Script)
-- [F# sample, very basic](https://github.com/nightroman/FarNet/tree/master/Modules/ScriptFS)
+- [C# sample](https://github.com/nightroman/FarNet/tree/master/Modules/Script)
+- [F# sample](https://github.com/nightroman/FarNet/tree/master/Modules/ScriptFS)
 
 ---
 ### Module samples
