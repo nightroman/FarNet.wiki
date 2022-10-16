@@ -60,17 +60,38 @@ may or may not work well depending on assembly versions.
 **Modern modules**
 
 These modules are loaded by `AssemblyLoadContext` when `<Module>.deps.json` exists.
+This way is more reliable, dependencies are resolved exactly by the deps files.
 
-ALC way is more reliable, dependencies are resolved exactly by the deps files.
+How to configure and build:
 
-How to build:
+(1) Include all generated dependency json files to the module folder.
 
-- In a project file add `<EnableDynamicLoading>true</EnableDynamicLoading>`.
-- Check project dependencies: nuget / projects, private (included) or not.
-- After build publish to the module directory using `dotnet publish`.
-- Keep all generated dependency json files.
+(2) Check project dependencies: nuget / projects, private (included) or not.
 
-`FarNet.template` modules are built like this.
+(3) Publish or direct build results to the module folder.
+Two possible ways to configure the project:
+
+(3.1) Set `OutDir` to the module folder and set `EnableDynamicLoading` to true,
+so that NuGet references are copied to the output:
+
+```xml
+  <PropertyGroup>
+    <OutDir>$(FarHome)\FarNet\Modules\$(AssemblyName)</OutDir>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+  </PropertyGroup>
+```
+
+(3.2) Use the post-build to publish build results and dependencies to the module folder:
+
+```xml
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+    <Exec Command="dotnet publish -c $(Configuration) -o $(FarHome)\FarNet\Modules\$(AssemblyName) --no-build" />
+  </Target>
+```
+
+In F# projects, when `FarNet.FSharpFar` is installed (recommended for F#), set
+`DisableImplicitFSharpCoreReference` to true and use private references to
+`FSharp.Core.dll` from this module to avoid duplicates.
 
 ---
 ### Sample code
