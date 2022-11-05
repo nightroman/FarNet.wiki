@@ -65,6 +65,7 @@ Library packages
 * [FarNet.FSharp.Charting](https://github.com/nightroman/FarNet.FSharp.Charting) - FarNet friendly FSharp.Charting extension
 * [FarNet.FSharp.Data](https://github.com/nightroman/FarNet.FSharp.Data) - FSharp.Data package for FarNet.FSharpFar
 * [FarNet.FSharp.PowerShell](https://github.com/nightroman/FarNet.FSharp.PowerShell) - F# friendly PowerShell extension
+* [FarNet.FSharp.Unquote](https://github.com/nightroman/FarNet.FSharp.Unquote) - Unquote package for FarNet.FSharpFar
 
 Scripting in Python
 
