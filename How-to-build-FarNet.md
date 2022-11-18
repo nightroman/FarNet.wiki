@@ -15,7 +15,7 @@ Build from the command line:
 
     Invoke-Build build
 
-Or open *FarNet6.sln* in Visual Studio and
+Or open *FarNet.sln* in Visual Studio and
 
 - Set *PowerShellFar* or *FarNetMan* as the startup project.
 - Choose the configuration *Debug* or *Release*.
