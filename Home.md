@@ -52,6 +52,7 @@ Utility modules
 Library packages
 
 * [FarNet.ScottPlot](https://github.com/nightroman/FarNet.ScottPlot) - ScottPlot for .NET modules and scripts in PowerShell, JavaScript, F#
+* [FarNet.SQLite](https://github.com/nightroman/FarNet.SQLite) - System.Data.SQLite package for FarNet and PowerShell
 
 <sup>(1)</sup> PowerShell modules
 
