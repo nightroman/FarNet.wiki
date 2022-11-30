@@ -20,4 +20,16 @@
 
 ---
 
+* [FarNet.ScottPlot](https://github.com/nightroman/FarNet.ScottPlot)
+* [FarNet.SQLite](https://github.com/nightroman/FarNet.SQLite)
+
+---
+
+* [FarNet.FSharp.Charting](https://github.com/nightroman/FarNet.FSharp.Charting)
+* [FarNet.FSharp.Data](https://github.com/nightroman/FarNet.FSharp.Data)
+* [FarNet.FSharp.PowerShell](https://github.com/nightroman/FarNet.FSharp.PowerShell)
+* [FarNet.FSharp.Unquote](https://github.com/nightroman/FarNet.FSharp.Unquote)
+
+---
+
 * [[Zoo]]
