@@ -1,5 +1,5 @@
-[FSharpFar]: https://github.com/nightroman/FarNet/blob/master/FSharpFar#readme
-[JavaScriptFar]: https://github.com/nightroman/FarNet/tree/master/JavaScriptFar#readme
+[FSharpFar]: https://github.com/nightroman/FarNet/blob/main/FSharpFar#readme
+[JavaScriptFar]: https://github.com/nightroman/FarNet/tree/main/JavaScriptFar#readme
 
 <img src="https://raw.githubusercontent.com/wiki/nightroman/FarNet/images/FarNetLogo.png" align="right"/>
 
@@ -41,7 +41,7 @@ Programming framework and modules
 
 Utility modules
 
-* [EditorKit](https://github.com/nightroman/FarNet/blob/master/EditorKit/README.md) - Uses [EditorConfig](https://editorconfig.org) files for editor configuration
+* [EditorKit](https://github.com/nightroman/FarNet/blob/main/EditorKit/README.md) - Uses [EditorConfig](https://editorconfig.org) files for editor configuration
 * [[FolderChart]] - Folder item sizes in a chart with some interaction
 * [[RightControl]] - Makes editor actions to work like in other editors
 * [[RightWords]] - Spell-checker in editors and editor controls
@@ -71,11 +71,11 @@ Common libraries
 
 Scripting in Python
 
-* [IronPythonFar](https://github.com/nightroman/FarNet/tree/master/Modules/IronPythonFar) - prototype module for Python
+* [IronPythonFar](https://github.com/nightroman/FarNet/tree/main/Modules/IronPythonFar) - prototype module for Python
 
 *HelpDown* - tools for composing Far Manager help in markdown
 
-* [HtmlToFarHelp](https://github.com/nightroman/FarNet/tree/master/HelpDown/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
+* [HtmlToFarHelp](https://github.com/nightroman/FarNet/tree/main/HelpDown/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
 * MarkdownToHtml - *Obsolete, removed, use Pandoc instead*
 
 For building FarNet on your own

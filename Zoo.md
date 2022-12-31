@@ -4,7 +4,7 @@
 
 This file data are maintained by Options \ Plugin configuration \ FarNet.
 
-[Import-Binary.ps1]: https://github.com/nightroman/PowerShelf/blob/master/Import-Binary.ps1
+[Import-Binary.ps1]: https://github.com/nightroman/PowerShelf/blob/main/Import-Binary.ps1
 
 To resurrect some data like complex masks for editors or drawers,
 you may use the PowerShell script [Import-Binary.ps1] and command:

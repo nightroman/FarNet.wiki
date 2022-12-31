@@ -7,12 +7,12 @@
 
 * [[CopyColor]]
 * [[Drawer]]
-* [EditorKit](https://github.com/nightroman/FarNet/blob/master/EditorKit/README.md)
-* [FarLite](https://github.com/nightroman/FarLite/blob/master/README.md)
-* [FarMongo](https://github.com/nightroman/FarMongo/blob/master/README.md)
+* [EditorKit](https://github.com/nightroman/FarNet/blob/main/EditorKit/README.md)
+* [FarLite](https://github.com/nightroman/FarLite/blob/main/README.md)
+* [FarMongo](https://github.com/nightroman/FarMongo/blob/main/README.md)
 * [[FolderChart]]
-* [FSharpFar](https://github.com/nightroman/FarNet/blob/master/FSharpFar/README.md)
-* [JavaScriptFar](https://github.com/nightroman/FarNet/tree/master/JavaScriptFar#readme)
+* [FSharpFar](https://github.com/nightroman/FarNet/blob/main/FSharpFar/README.md)
+* [JavaScriptFar](https://github.com/nightroman/FarNet/tree/main/JavaScriptFar#readme)
 * [[PowerShellFar]]
 * [[RightControl]]
 * [[RightWords]]

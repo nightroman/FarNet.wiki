@@ -1,7 +1,7 @@
 ﻿
 FolderChart is the FarNet module for Far Manager.
 
-See [FolderChart/README](https://github.com/nightroman/FarNet/blob/master/FolderChart/README.md).
+See [FolderChart/README](https://github.com/nightroman/FarNet/blob/main/FolderChart/README.md).
 
 ---
 

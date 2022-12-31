@@ -129,27 +129,27 @@ type FSharpTool() =
 ### FarNet scripts
 
 FarNet scripts are usual assemblies with some methods designed as `fn:` commands.
-See [README](https://github.com/nightroman/FarNet/tree/master/FarNet#readme) for details.
+See [README](https://github.com/nightroman/FarNet/tree/main/FarNet#readme) for details.
 
 Sample scripts:
 
-- [C# sample](https://github.com/nightroman/FarNet/tree/master/Modules/Script)
-- [F# sample](https://github.com/nightroman/FarNet/tree/master/Modules/ScriptFS)
+- [C# sample](https://github.com/nightroman/FarNet/tree/main/Modules/Script)
+- [F# sample](https://github.com/nightroman/FarNet/tree/main/Modules/ScriptFS)
 
 ---
 ### Module samples
 
-[Backslash](https://github.com/nightroman/FarNet/tree/master/Modules/Backslash)
+[Backslash](https://github.com/nightroman/FarNet/tree/main/Modules/Backslash)
 
 * Escapes and unescapes \ and " in editor selection
 
-[EditorKit](https://github.com/nightroman/FarNet/tree/master/EditorKit)
+[EditorKit](https://github.com/nightroman/FarNet/tree/main/EditorKit)
 
 * Supports `.editorconfig` files
 * Trims line ends on saving a file
 * Sets tabs expansion mode and indentation size
 
-[FarNet.Demo](https://github.com/nightroman/FarNet/tree/master/Modules/FarNet.Demo)
+[FarNet.Demo](https://github.com/nightroman/FarNet/tree/main/Modules/FarNet.Demo)
 
 * Host class (not pre-loaded)
 * Menu tool class (all areas)
@@ -159,18 +159,18 @@ Sample scripts:
 * Module help files (.hlf, English and Russian)
 * Localized module resources (English and Russian)
 
-[TryPanelCSharp](https://github.com/nightroman/FarNet/tree/master/Modules/TryPanelCSharp)
+[TryPanelCSharp](https://github.com/nightroman/FarNet/tree/main/Modules/TryPanelCSharp)
 
 * Explorer creating and deleting virtual files
 * Related panel with some user interaction
 * Plugin menu item which opens the panel
 
-[TryPanelFSharp](https://github.com/nightroman/FarNet/tree/master/FSharpFar/samples/TryPanelFSharp)
+[TryPanelFSharp](https://github.com/nightroman/FarNet/tree/main/FSharpFar/samples/TryPanelFSharp)
 
 * The same module as above but written in F#
 * With FSharpFar this code may be run as a script
 
-[IronPythonFar](https://github.com/nightroman/FarNet/tree/master/Modules/IronPythonFar)
+[IronPythonFar](https://github.com/nightroman/FarNet/tree/main/Modules/IronPythonFar)
 
 * Scripting in Python using IronPython 3
 * It is simple but may be useful for Python developers

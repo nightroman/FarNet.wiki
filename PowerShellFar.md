@@ -11,7 +11,7 @@ NuGet package [FarNet.PowerShellFar](https://www.nuget.org/packages/FarNet.Power
 
 ---
 
-- [PowerShellFar documentation](https://github.com/nightroman/FarNet/blob/master/PowerShellFar/README.md)
+- [PowerShellFar documentation](https://github.com/nightroman/FarNet/blob/main/PowerShellFar/README.md)
 - [[PowerShellFar features]] - overview of the main menu features
 - [[Out-FarPanel walkthrough|Out~FarPanel walkthrough]] - how to explore any .NET objects
 - [[TabExpansion2]] - how to define code completers

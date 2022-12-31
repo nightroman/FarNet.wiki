@@ -5,7 +5,7 @@ is to replace the native function `TabExpansion2` with a slightly modified.
 
 ### TabExpansion2.ps1
 
-- [TabExpansion2.ps1 source](https://github.com/nightroman/FarNet/blob/master/PowerShellFar/TabExpansion2.ps1)
+- [TabExpansion2.ps1 source](https://github.com/nightroman/FarNet/blob/main/PowerShellFar/TabExpansion2.ps1)
 - [TabExpansion2 @ PSGallery](https://www.powershellgallery.com/packages/TabExpansion2)
 
 `TabExpansion2.ps1` defines the custom function `TabExpansion2` and functions
@@ -94,9 +94,9 @@ the `$result`, i.e. add, remove, or change items.
 
 ### Examples
 
-- [Invoke-Build.ArgumentCompleters.ps1](https://github.com/nightroman/Invoke-Build/blob/master/Invoke-Build.ArgumentCompleters.ps1)
+- [Invoke-Build.ArgumentCompleters.ps1](https://github.com/nightroman/Invoke-Build/blob/main/Invoke-Build.ArgumentCompleters.ps1)
 Argument completers for [Invoke-Build](https://github.com/nightroman/Invoke-Build)
-- [Mdbc.ArgumentCompleters.ps1](https://github.com/nightroman/Mdbc/blob/master/Scripts/Mdbc.ArgumentCompleters.ps1)
+- [Mdbc.ArgumentCompleters.ps1](https://github.com/nightroman/Mdbc/blob/main/Scripts/Mdbc.ArgumentCompleters.ps1)
 Argument completers for [Mdbc](https://github.com/nightroman/Mdbc)
-- [ArgumentCompleters.ps1](https://github.com/nightroman/FarNet/blob/master/PowerShellFar/Bench/ArgumentCompleters.ps1)
+- [ArgumentCompleters.ps1](https://github.com/nightroman/FarNet/blob/main/PowerShellFar/Bench/ArgumentCompleters.ps1)
 Argument, input, and result completers

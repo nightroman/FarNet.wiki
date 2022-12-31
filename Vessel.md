@@ -4,7 +4,7 @@ and tools for opening files, navigating to folders, invoking commands.
 
 The name originally comes from "**V**iew/**E**dit/**S**ave/**SEL**ect history".
 
-See the details in [README](https://github.com/nightroman/FarNet/blob/master/Vessel/README.md).
+See the details in [README](https://github.com/nightroman/FarNet/blob/main/Vessel/README.md).
 
 ---
 
