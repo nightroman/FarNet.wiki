@@ -41,6 +41,7 @@ Programming framework and modules
 
 Utility modules
 
+* [GitKit](https://github.com/nightroman/FarNet/blob/main/GitKit/README.md) - Uses [LibGit2Sharp](https://github.com/libgit2/libgit2sharp) for git panels and operations
 * [EditorKit](https://github.com/nightroman/FarNet/blob/main/EditorKit/README.md) - Uses [EditorConfig](https://editorconfig.org) files for editor configuration
 * [[FolderChart]] - Folder item sizes in a chart with some interaction
 * [[RightControl]] - Makes editor actions to work like in other editors
