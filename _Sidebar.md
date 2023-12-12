@@ -1,7 +1,7 @@
 
 * [[Home]]
 * [[FarNet]]
-* [FarNet module template](https://github.com/nightroman/FarNet.template#readme)
+* [FarNet templates](https://github.com/nightroman/FarNet.template#readme)
 
 ---
 
