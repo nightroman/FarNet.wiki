@@ -34,7 +34,7 @@ Major modules:
 
 Programming framework and modules
 
-* [[FarNet]] - .NET API for Far Manager and platform for modules
+* [[FarNet]] - Far Manager .NET API and platform for modules
 * [[PowerShellFar]] - PowerShell Core host, scripts, modules <sup>(1)</sup>
 * [FSharpFar] - F# interactive, scripting, and editor services <sup>(2)</sup>
 * [JavaScriptFar] - scripting in JavaScript with V8 engine
@@ -58,10 +58,10 @@ Common libraries
 <sup>(1)</sup> PowerShell modules
 
 * [FarDescription](https://github.com/nightroman/FarDescription#readme) - Descriptions of files and directories
-* [FarGit](https://github.com/nightroman/FarGit#readme) - Git tools for Far Manager
 * [FarLite](https://github.com/nightroman/FarLite#readme) - LiteDB browser
 * [FarMongo](https://github.com/nightroman/FarMongo#readme) - MongoDB browser
 * [FarNet.SQLite](https://github.com/nightroman/FarNet.SQLite) - System.Data.SQLite package for FarNet and PowerShell
+* (Deprecated) [FarGit](https://github.com/nightroman/FarGit) - Old script module replaced by GitKit
 
 <sup>(2)</sup> FSharpFar libraries
 
