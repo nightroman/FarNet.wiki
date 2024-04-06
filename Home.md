@@ -53,6 +53,7 @@ Utility modules
 Common libraries
 
 * [FarNet.ScottPlot](https://github.com/nightroman/FarNet.ScottPlot) - ScottPlot for .NET modules and scripts in PowerShell, JavaScript, F#
+* [FarNet.Redis](https://github.com/nightroman/FarNet.Redis) - StackExchange.Redis PowerShell module and FarNet library
 * [FarNet.SQLite](https://github.com/nightroman/FarNet.SQLite) - System.Data.SQLite package for FarNet and PowerShell
 
 <sup>(1)</sup> PowerShell modules
@@ -60,6 +61,7 @@ Common libraries
 * [FarDescription](https://github.com/nightroman/FarDescription#readme) - Descriptions of files and directories
 * [FarLite](https://github.com/nightroman/FarLite#readme) - LiteDB browser
 * [FarMongo](https://github.com/nightroman/FarMongo#readme) - MongoDB browser
+* [FarNet.Redis](https://github.com/nightroman/FarNet.Redis) - StackExchange.Redis PowerShell module and FarNet library
 * [FarNet.SQLite](https://github.com/nightroman/FarNet.SQLite) - System.Data.SQLite package for FarNet and PowerShell
 * (Deprecated) [FarGit](https://github.com/nightroman/FarGit) - Old script module replaced by GitKit
 
