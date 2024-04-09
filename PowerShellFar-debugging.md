@@ -1,7 +1,7 @@
 
 ## VSCode debugger
 
-The best debugging tool is the PowerShell extension of VSCode. Configure its
+The best debugging tool is the VSCode PowerShell extension. Configure its
 debugger: in global or local `settings.json` add the following entry to
 `launch` / `configurations`:
 
@@ -21,26 +21,29 @@ debugger opens the source code at the active breakpoint.
 
 ### Known issues
 
+(1) Run VSCode as admin if Far Manager runs as admin. Otherwise attaching
+the debugger may not work silently or with cryptic errors from `OmniSharp`.
+
+<!---->
+
 [#4843]: https://github.com/PowerShell/vscode-powershell/issues/4843
 
-(1) With the latest released VSCode PowerShell, attaching the debugger fails,
-see [#4843]. Until the fix is released, use VSCode PowerShell v2024.3.0-preview
-or later.
+(2) Use the latest VSCode PowerShell (v2024.2.0 or v2024.3.0-preview).
+In older versions attaching the debugger fails, see [#4843].
+
+<!---->
 
 [#4489]: https://github.com/PowerShell/vscode-powershell/issues/4489
 
-(2) With the latest VSCode PowerShell, breakpoints set in Far Manager are
-removed when VSCode debugger attaches, see [#4489]. Until this issue is fixed,
-set breakpoints in VSCode instead.
+(3) Breakpoints set in Far Manager are removed when debugger attaches, see [#4489].
+Until this issue is fixed, set breakpoints in VSCode instead.
 
-(3) Consider running VSCode as admin if Far Manager runs as admin. Otherwise
-attaching the debugger may not work silently or with cryptic errors from
-`OmniSharp`.
+<!---->
 
 (4) On starting the debugger you may see the below message. PowerShell is not
 loaded yet, e.g. due to no .ps1 files in the workspace or loading in progress.
-Then try starting again in a few seconds. Or consider opening VSCode in
-workspaces / folders with some .ps1 files, e.g. scripts to be debugged.
+Then try F5 in a few seconds. Or open VSCode in folders with some .ps1 files,
+e.g. scripts to be debugged.
 
 > Cannot debug or run a PowerShell script until the PowerShell session has
 started. Wait for the PowerShell session to finish starting and try again.
