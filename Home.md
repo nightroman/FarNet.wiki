@@ -64,6 +64,7 @@ Common libraries
 * [FarMongo](https://github.com/nightroman/FarMongo#readme) - MongoDB browser
 * [FarNet.Redis](https://github.com/nightroman/FarNet.Redis) - StackExchange.Redis PowerShell module and FarNet library
 * [FarNet.SQLite](https://github.com/nightroman/FarNet.SQLite) - System.Data.SQLite package for FarNet and PowerShell
+* [FarNet.Stateless](https://github.com/nightroman/FarNet.Stateless) - Stateless library interactive helpers
 * (Deprecated) [FarGit](https://github.com/nightroman/FarGit) - Old script module replaced by GitKit
 
 <sup>(2)</sup> FSharpFar libraries
