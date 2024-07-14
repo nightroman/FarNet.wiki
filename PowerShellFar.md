@@ -16,5 +16,6 @@ NuGet package [FarNet.PowerShellFar](https://www.nuget.org/packages/FarNet.Power
 - [[PowerShellFar debugging]] - how to debug PowerShell scripts
 - [[PowerShellFar run from editor]] - invoke scripts by F5, some tips
 - [[PowerShellFar user commands]] - custom commands with prefixes
+- [[PowerShell FarNet modules]] - special PowerShell modules
 - [[Out-FarPanel walkthrough|Out~FarPanel walkthrough]] - how to explore any .NET objects
 - [[TabExpansion2]] - how to define code completers
