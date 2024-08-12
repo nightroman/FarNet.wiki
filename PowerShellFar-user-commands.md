@@ -67,3 +67,33 @@ As a result, you get
 
 - PowerShell code completion as for `Invoke-Build`.
 - Ability to copy and reuse `ib:` commands in pwsh.
+
+## Using Lua macros
+
+Alternatively, Lua macros may be used for similar commands.
+
+### see: for Go-Everything.ps1
+
+```lua
+CommandLine {
+  id = "f5ad6f53-859f-4bf0-95ee-f3feba3c7a20";
+  description = "Go-Everything";
+  prefixes = "see";
+  action = function(prefix, text)
+    Plugin.SyncCall("10435532-9BB3-487B-A045-B0E6ECAAB6BC", "ps: Go-Everything.ps1 " .. text)
+  end;
+}
+```
+
+### ib: for Invoke-Build
+
+```lua
+CommandLine {
+  id = "fd44c660-ae10-4a36-b933-64aa74cef6c9";
+  description = "Invoke-Build";
+  prefixes = "ib";
+  action = function(prefix, text)
+    Plugin.SyncCall("10435532-9BB3-487B-A045-B0E6ECAAB6BC", "ps: Invoke-Build " .. text)
+  end;
+}
+```
