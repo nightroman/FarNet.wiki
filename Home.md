@@ -81,7 +81,6 @@ Scripting in Python
 *HelpDown* - tools for composing Far Manager help in markdown
 
 * [HtmlToFarHelp](https://github.com/nightroman/FarNet/tree/main/HelpDown/HtmlToFarHelp) - Converts HTML files to Far Manager HLF files
-* MarkdownToHtml - *Obsolete, removed, use Pandoc instead*
 
 For building FarNet on your own
 
