@@ -42,6 +42,7 @@ Programming framework and modules
 Utility modules
 
 * [GitKit](https://github.com/nightroman/FarNet/blob/main/GitKit/README.md) - Uses [LibGit2Sharp](https://github.com/libgit2/libgit2sharp) for git panels and operations
+* [JsonKit](https://github.com/nightroman/FarNet/blob/main/JsonKit/README.md) - JSON file browser and helpers
 * [RedisKit](https://github.com/nightroman/FarNet/blob/main/RedisKit/README.md) - Uses `FarNet.Redis` for Redis panels and operations
 * [EditorKit](https://github.com/nightroman/FarNet/blob/main/EditorKit/README.md) - Uses [EditorConfig](https://editorconfig.org) files for editor configuration
 * [[FolderChart]] - Folder item sizes in a chart with some interaction
