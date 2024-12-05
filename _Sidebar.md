@@ -12,8 +12,11 @@
 * [FarMongo](https://github.com/nightroman/FarMongo/blob/main/README.md)
 * [[FolderChart]]
 * [FSharpFar](https://github.com/nightroman/FarNet/blob/main/FSharpFar/README.md)
-* [JavaScriptFar](https://github.com/nightroman/FarNet/tree/main/JavaScriptFar#readme)
+* [GitKit](https://github.com/nightroman/FarNet/blob/main/GitKit/README.md)
+* [JavaScriptFar](https://github.com/nightroman/FarNet/tree/main/JavaScriptFar/README.md)
+* [JsonKit](https://github.com/nightroman/FarNet/blob/main/JsonKit/README.md)
 * [[PowerShellFar]]
+* [RedisKit](https://github.com/nightroman/FarNet/blob/main/RedisKit/README.md)
 * [[RightControl]]
 * [[RightWords]]
 * [[Vessel]]
@@ -21,6 +24,7 @@
 ---
 
 * [FarNet.ScottPlot](https://github.com/nightroman/FarNet.ScottPlot)
+* [FarNet.Redis](https://github.com/nightroman/FarNet.Redis)
 * [FarNet.SQLite](https://github.com/nightroman/FarNet.SQLite)
 
 ---
