@@ -2,6 +2,7 @@
 The following PowerShell modules `FarNet.*` have dual nature:
 
 * [FarNet.Redis](https://github.com/nightroman/FarNet.Redis)
+* [FarNet.ScottPlot](https://github.com/nightroman/FarNet.ScottPlot)
 * [FarNet.SQLite](https://github.com/nightroman/FarNet.SQLite)
 * [FarNet.Stateless](https://github.com/nightroman/FarNet.Stateless)
 
