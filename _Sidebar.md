@@ -10,7 +10,6 @@
 **Modules**
 
 - [[CopyColor]]
-- [[Drawer]]
 - [EditorKit](https://github.com/nightroman/FarNet/blob/main/EditorKit/README.md)
 - [FarLite](https://github.com/nightroman/FarLite/blob/main/README.md)
 - [FarMongo](https://github.com/nightroman/FarMongo/blob/main/README.md)

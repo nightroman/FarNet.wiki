@@ -44,13 +44,12 @@ Utility modules
 * [GitKit](https://github.com/nightroman/FarNet/blob/main/GitKit/README.md) - Uses [LibGit2Sharp](https://github.com/libgit2/libgit2sharp) for git panels and operations
 * [JsonKit](https://github.com/nightroman/FarNet/blob/main/JsonKit/README.md) - JSON file browser and helpers
 * [RedisKit](https://github.com/nightroman/FarNet/blob/main/RedisKit/README.md) - Uses `FarNet.Redis` for Redis panels and operations
-* [EditorKit](https://github.com/nightroman/FarNet/blob/main/EditorKit/README.md) - Uses [EditorConfig](https://editorconfig.org) files for editor configuration
+* [EditorKit](https://github.com/nightroman/FarNet/blob/main/EditorKit/README.md) - Editor configuration and color drawers
 * [[FolderChart]] - Folder item sizes in a chart with some interaction
 * [[RightControl]] - Makes editor actions to work like in other editors
 * [[RightWords]] - Spell-checker in editors and editor controls
 * [[Vessel]] - Smart history of files and folders
 * [[CopyColor]] - Copy text with syntax highlighting to clipboard
-* [[Drawer]] - Editor color drawers
 
 Common libraries
 
